@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MurMuresUrbains</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" sizes="16x16"  href="/favicons/favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+
+</head>
+<body>   
+    <header>
+        <div class="logo">
+            <a href="../index.html"><img src="../images/logograffiti.png" alt="MurMuresUrbains Logo"></a>            
+            <h1>MURMURES URBAINS: LE FESTIVAL Où LES MURS PARLENT</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="programme.html">Programme</a></li>
+            <li><a href="inscription.html">Inscription</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="infos.html">Infos pratiques</a></li>
+          </ul>
+        </nav>
+    </header> 
+
+
+  <div class="inscription-flex">
+    <section class="tableau-inscription">
+      <form action="#" method="post" class="form-inscription">
+        <fieldset>
+        <legend>Inscription au Festival MurMures Urbains</legend>
+
+        <label for="nom">Nom :</label><br>
+        <input type="text" id="nom" name="nom" required><br><br>
+
+        <label for="prenom">Prénom :</label><br>
+        <input type="text" id="prenom" name="prenom" required><br><br>
+
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email" placeholder="exemple@domaine.com"required><br><br>
+
+        <label for="date_de_naissance">Date de naissance :</label>
+        <input type="date" id="date_de_naissance" name="date_de_naissance" required><br><br>
+
+        <label for="femme">Femme:</label>
+        <input type="radio" id="femme" name="sexe" value="femme" checked />
+
+        <label for="homme">Homme</label>
+        <input type="radio" id="homme" name="sexe" value="homme"/>
+
+        <label for="autre">Autre</label>
+        <input type="radio" id="autre" name="sexe" value="autre"/><br><br>
+
+        <label for="photo">Télécharger une photo :</label><br><br>
+        <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+        <label for="pays">Selectionnez votre pays de provenance: </label><br  >
+        <select id="pays" name="pays"><br><br>
+          <option value="france">France</option>
+          <option value="belgique">Belgique</option>
+          <option value="suisse">Suisse</option>
+          <option value="canada">Canada</option>
+          <option value="etats_unis">États-Unis</option>
+          <option value="japon">Japon</option>
+          <option value="Australie">Australie</option>
+          <option value="autre">Autre</option>
+        </select><br>
+
+        <label for="type_ateliers">choix d'ateliers (plusieurs choix possibles) :</label><br><br>
+        <input type="checkbox" id="graffiti" name="atelier" value="graffiti">
+        <label for="graffiti"> Graffiti</label>
+        <input type="checkbox" id="pochoir" name="atelier" value="pochoir">
+        <label for="pochoir"> Pochoir</label>
+        <input type="checkbox" id="art_numerique" name="atelier" value="art_numerique">
+        <label for="art_numerique"> Art numérique</label><br><br>
+        <input type="checkbox" id="murales" name="atelier" value="murales">
+        <label for="murales"> Murales</label>
+        <input type="checkbox" id="performances" name="atelier" value="performances">
+        <label for="performances"> Performances en direct</label>
+        <input type="checkbox" id="ateliers_enfants" name="atelier" value="ateliers_enfants">
+        <label for="ateliers_enfants"> Ateliers pour enfants</label><br><br>
+        <select id="type_billets" name="type_billets">
+          <option value="" disabled selected>Choisissez votre type de billet:</option>
+          <option value="Étudiant">Billet étudiant</option>
+          <option value="Standard">Billet standard</option>
+          <option value="VIP">Billet VIP</option>
+        </select><br>
+        <label for="commentaires">Commentaires supplémentaires :</label>
+        <textarea id="commentaires" name="commentaires"></textarea><br><br>
+        <button type="submit">S'inscrire</button><br><br>
+        <label>
+        <input type="checkbox" name="accept" required>
+          Acceptation des conditions d'utilisation
+        </label>
+        </fieldset>
+      </form>
+    </section>  
+  </div>
+
+  <footer>&copy; 2025 MurMures Urbains - Festival annuel de Street art</footer>
+</body>
+</html>
